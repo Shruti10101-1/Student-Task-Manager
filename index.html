@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Task Manager</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2>TaskFlow</h2>
+
+        <nav>
+            <a href="#" class="active">🏠 Dashboard</a>
+            <a href="#tasks">📋 My Tasks</a>
+            <a href="#completed">✅ Completed</a>
+            <a href="#pending">⏳ Pending</a>
+            <a href="#footer">⚙️ Settings</a>
+        </nav>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- NAVBAR -->
+        <header class="navbar">
+
+            <h2>Dashboard</h2>
+
+            <button id="openForm">+ Add New Task</button>
+
+        </header>
+
+
+        <!-- DASHBOARD -->
+        <section class="welcome">
+
+            <h1>Welcome Back, Student! 👋</h1>
+
+            <p>Organize your tasks and achieve your goals.</p>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed Tasks</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Tasks</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- ADD TASK FORM -->
+        <section class="add-task-section" id="addTaskSection">
+
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+
+                <input type="text" id="taskTitle"
+                    placeholder="Enter task name" required>
+
+                <input type="date" id="taskDate" required>
+
+                <select id="taskPriority">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium">Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+
+                <button type="submit">Add Task</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- TASK CARDS -->
+        <section class="task-section" id="tasks">
+
+            <h2>My Tasks</h2>
+
+            <div class="task-container" id="taskList">
+
+                <p>No tasks available. Add your first task!</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer id="footer">
+
+            <p>© 2026 Student Task Manager | Designed by Shruti</p>
+
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
